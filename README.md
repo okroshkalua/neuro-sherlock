@@ -42,7 +42,7 @@ Live WebSocket contract:
 - Case Bible: `cases/*.yaml`, truth/timeline/evidence/allowed_lies/deny_allow_matrix.
 - Suspect Agent: `app/suspect.py`, Gemini через env, fallback без секрета для локального демо.
 - Claim Logger: `app/claims.py`, структурирует утверждения подозреваемого.
-- Contradiction Judge: `app/judge.py`, не зависит от suspect и решает 4 класса.
+- Contradiction Judge: `app/judge.py`, отдельный Gemini LLM Judge с JSON verdict schema; rule-based fallback включается только если Gemini недоступен/сломался.
 - Noir Frontend: `frontend/index.html`, `frontend/style.css`, `frontend/app.js`.
 - Assets: `frontend/assets/textures/black-paper.png` downloaded from Transparent Textures, custom SVG sprites in `frontend/assets/sprites/`.
 - Case-specific sprite sheets: `museum_watch-sheet.svg`, `clinic_poison-sheet.svg`, `server_room-sheet.svg`; each has `neutral/nervous/angry` frames.

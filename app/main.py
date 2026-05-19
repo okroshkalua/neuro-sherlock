@@ -7,7 +7,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from .cases import load_cases, get_case
 from .claims import extract_claims
-from .judge import judge_contradiction
+from .judge import judge_contradiction_with_source
 from . import live as live_module
 from .logging_middleware import RequestLogMiddleware
 from .models import ContradictionIn, GameSession, MessageIn
@@ -53,13 +53,13 @@ def message(session_id: str, body: MessageIn):
 def contradiction(session_id: str, body: ContradictionIn):
     s=SESSIONS.get(session_id)
     if not s: raise HTTPException(404, 'session not found')
-    c=get_case(s.case_id); t=time.perf_counter(); verdict=judge_contradiction(c, [x.text for x in s.claim_log], body.explanation)
+    c=get_case(s.case_id); t=time.perf_counter(); verdict, judge_source=judge_contradiction_with_source(c, [x.text for x in s.claim_log], body.explanation)
     METRICS['judge_ms'].append((time.perf_counter()-t)*1000); METRICS['verdicts'][verdict.strength]+=1; s.verdicts.append(verdict)
     conflicts = [{'type':'claim','text':x} for x in verdict.conflict_claims] + [
         {'type':'evidence','id':e.id,'title':e.title,'text':e.content}
         for e in c.evidence if e.id in verdict.conflict_evidence
     ]
-    return {'session_id':session_id,'verdict':verdict.model_dump(),'conflicts':conflicts}
+    return {'session_id':session_id,'verdict':verdict.model_dump(),'judge_source':judge_source,'conflicts':conflicts}
 @app.get('/api/sessions/{session_id}/verdict')
 def last_verdict(session_id: str):
     s=SESSIONS.get(session_id)
