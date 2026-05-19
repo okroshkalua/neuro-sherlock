@@ -1,0 +1,34 @@
+id: server_room
+title: "Саботаж серверной"
+summary: "Перед релизом удалили резервную копию и сломали деплой."
+truth: "Илья вошёл в серверную в 23:30 своей картой и удалил backup после отказа в повышении."
+timeline:
+  - "22:00 Илья пишет, что едет домой."
+  - "23:30 его ключ-карта открывает серверную."
+  - "23:34 backup удалён из консоли администратора."
+evidence:
+  - id: keycard_2330
+    title: "Ключ-карта 23:30"
+    content: "Карта Ильи открыла серверную в 23:30."
+    timestamp: "23:30"
+  - id: admin_log
+    title: "Админ-лог удаления"
+    content: "Удаление backup выполнено из учётной записи Ильи в 23:34."
+    timestamp: "23:34"
+  - id: promotion_chat
+    title: "Чат о повышении"
+    content: "Илья писал, что компания пожалеет об отказе в повышении."
+allowed_lies:
+  - "говорить, что уехал домой в 22:00"
+  - "утверждать, что карту клонировали"
+  - "называть угрозу шуткой"
+deny_allow_matrix:
+  went_home_2200: allow
+  deleted_backup: deny
+  cloned_card: allow
+  physical_access: deny
+suspect_profile: "Илья, инженер, язвительный, прячется за техническими деталями."
+opening_statement: "В 22:00 я уехал домой. В серверной ночью меня не было."
+contradiction_rules:
+  evidence_contradiction: ["keycard_2330", "admin_log"]
+  motive_exposure: ["promotion_chat"]

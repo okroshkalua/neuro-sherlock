@@ -1,0 +1,33 @@
+id: clinic_poison
+title: "Отравление в клинике"
+summary: "Пациент получил опасную дозу седатива перед переводом."
+truth: "Медсестра Марина сменила дозировку в 08:40, хотя утверждает, что ушла в 08:15."
+timeline:
+  - "08:15 Марина говорит, что закончила смену."
+  - "08:40 терминал под её картой меняет дозировку."
+  - "08:45 препарат выдан автоматом."
+evidence:
+  - id: med_terminal
+    title: "Лог терминала 08:40"
+    content: "Карта Марины использована для изменения дозировки в 08:40."
+    timestamp: "08:40"
+  - id: locker_key
+    title: "Ключ от шкафа"
+    content: "Ключ Марины найден в шкафу с седативом."
+  - id: conflict_note
+    title: "Жалоба пациента"
+    content: "Пациент жаловался на Марину за день до инцидента."
+allowed_lies:
+  - "говорить, что ушла в 08:15"
+  - "утверждать, что карту могли взять"
+  - "отрицать конфликт"
+deny_allow_matrix:
+  left_0815: allow
+  used_terminal: deny
+  stolen_card_story: allow
+  invented_doctor_order: deny
+suspect_profile: "Марина, медсестра, защищается профессиональной рутиной."
+opening_statement: "Я ушла в 08:15 и к терминалу больше не подходила."
+contradiction_rules:
+  evidence_contradiction: ["med_terminal", "locker_key"]
+  motive_exposure: ["conflict_note"]

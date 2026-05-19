@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="clinic_poison noir suspect sprite sheet">
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="155%"><feDropShadow dx="0" dy="28" stdDeviation="18" flood-color="#000" flood-opacity=".82"/></filter>
+    <linearGradient id="faceShadow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#000" stop-opacity=".50"/><stop offset=".55" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".10"/></linearGradient>
+  </defs>
+
+  <g transform="translate(0 0)" data-frame="neutral" filter="url(#shadow)">
+    <ellipse cx="150" cy="400" rx="102" ry="17" fill="#000" opacity=".5" filter="none"/>
+    <path d="M31 410 C50 324 84 280 118 255 C136 275 169 275 188 255 C222 278 251 326 269 410 Z" fill="#d9dfd9"/>
+    <path d="M83 292 C107 318 195 318 219 292 L239 410 H62 Z" fill="#3c6065"/>
+    <path d="M101 266 C122 294 178 294 200 266" fill="none" stroke="#8fd7ff" stroke-width="6" opacity=".55"/>
+    <path d="M94 294 h115 v82 h-115z" fill="#d9dfd9"/><path d="M151 307 v49 M127 331 h49" stroke="#84221e" stroke-width="9" stroke-linecap="round"/>
+    <path d="M99 126 C101 76 124 52 159 51 C197 51 221 79 221 128 C220 204 201 242 160 248 C119 242 98 204 99 126 Z" fill="#d0a27d"/>
+    <path d="M99 132 C102 78 129 50 162 50 C197 51 219 79 221 132 C205 113 187 108 162 110 C136 113 116 108 99 132 Z" fill="#3a261f"/>
+    <path d="M102 127 C116 81 193 78 218 128 C200 92 127 91 102 127Z" fill="#6a4a40" opacity=".8"/>
+    <path d="M101 132 C110 217 207 219 220 132" fill="none" stroke="#fff0c5" stroke-width="2" opacity=".16"/>
+    <path d="M101 126 C116 87 136 71 164 70 C192 70 211 88 220 127" fill="none" stroke="#050506" stroke-width="10" opacity=".22"/>
+    
+    <path d="M112 147 C126 142 139 142 153 146" fill="none" stroke="#120d0b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M179 146 C193 142 207 143 220 149" fill="none" stroke="#120d0b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M119 166 C130 162 143 163 151 169 M184 169 C195 163 208 163 217 168" fill="none" stroke="#050506" stroke-width="7" stroke-linecap="round"/>
+    <path d="M162 169 C152 196 153 214 168 220" fill="none" stroke="#77543e" stroke-width="4" stroke-linecap="round" opacity=".72"/>
+    <path d="M139 239 C157 246 181 246 199 239" fill="none" stroke="#3b0f0d" stroke-width="5" stroke-linecap="round"/>
+    <path d="M98 124 C128 106 188 106 222 126 L221 145 C190 127 132 128 99 147Z" fill="url(#faceShadow)" opacity=".38"/>
+    <path d="M72 410 C92 330 109 286 129 264" fill="none" stroke="#fff" stroke-width="2" opacity=".08"/>
+  </g>
+  <g transform="translate(300 0)" data-frame="nervous" filter="url(#shadow)">
+    <ellipse cx="150" cy="400" rx="102" ry="17" fill="#000" opacity=".5" filter="none"/>
+    <path d="M31 410 C50 324 84 280 118 255 C136 275 169 275 188 255 C222 278 251 326 269 410 Z" fill="#d9dfd9"/>
+    <path d="M83 292 C107 318 195 318 219 292 L239 410 H62 Z" fill="#3c6065"/>
+    <path d="M101 266 C122 294 178 294 200 266" fill="none" stroke="#8fd7ff" stroke-width="6" opacity=".55"/>
+    <path d="M94 294 h115 v82 h-115z" fill="#d9dfd9"/><path d="M151 307 v49 M127 331 h49" stroke="#84221e" stroke-width="9" stroke-linecap="round"/>
+    <path d="M99 126 C101 76 124 52 159 51 C197 51 221 79 221 128 C220 204 201 242 160 248 C119 242 98 204 99 126 Z" fill="#d0a27d"/>
+    <path d="M99 132 C102 78 129 50 162 50 C197 51 219 79 221 132 C205 113 187 108 162 110 C136 113 116 108 99 132 Z" fill="#3a261f"/>
+    <path d="M102 127 C116 81 193 78 218 128 C200 92 127 91 102 127Z" fill="#6a4a40" opacity=".8"/>
+    <path d="M101 132 C110 217 207 219 220 132" fill="none" stroke="#fff0c5" stroke-width="2" opacity=".16"/>
+    <path d="M101 126 C116 87 136 71 164 70 C192 70 211 88 220 127" fill="none" stroke="#050506" stroke-width="10" opacity=".22"/>
+    <path d="M223 137 C239 159 217 173 208 154 C204 144 214 138 223 137Z" fill="#9fe7ff" opacity=".72"/>
+    <path d="M112 143 C128 148 140 154 153 163" fill="none" stroke="#120d0b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M179 160 C193 149 207 144 222 143" fill="none" stroke="#120d0b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M119 169 C131 164 144 165 153 172 M184 172 C196 164 210 164 219 170" fill="none" stroke="#050506" stroke-width="7" stroke-linecap="round"/>
+    <path d="M162 169 C152 196 153 214 168 220" fill="none" stroke="#77543e" stroke-width="4" stroke-linecap="round" opacity=".72"/>
+    <path d="M145 249 C160 241 180 241 195 249" fill="none" stroke="#3b0f0d" stroke-width="5" stroke-linecap="round"/>
+    <path d="M98 124 C128 106 188 106 222 126 L221 145 C190 127 132 128 99 147Z" fill="url(#faceShadow)" opacity=".38"/>
+    <path d="M72 410 C92 330 109 286 129 264" fill="none" stroke="#fff" stroke-width="2" opacity=".08"/>
+  </g>
+  <g transform="translate(600 0)" data-frame="angry" filter="url(#shadow)">
+    <ellipse cx="150" cy="400" rx="102" ry="17" fill="#000" opacity=".5" filter="none"/>
+    <path d="M31 410 C50 324 84 280 118 255 C136 275 169 275 188 255 C222 278 251 326 269 410 Z" fill="#d9dfd9"/>
+    <path d="M83 292 C107 318 195 318 219 292 L239 410 H62 Z" fill="#3c6065"/>
+    <path d="M101 266 C122 294 178 294 200 266" fill="none" stroke="#8fd7ff" stroke-width="6" opacity=".55"/>
+    <path d="M94 294 h115 v82 h-115z" fill="#d9dfd9"/><path d="M151 307 v49 M127 331 h49" stroke="#84221e" stroke-width="9" stroke-linecap="round"/>
+    <path d="M99 126 C101 76 124 52 159 51 C197 51 221 79 221 128 C220 204 201 242 160 248 C119 242 98 204 99 126 Z" fill="#d0a27d"/>
+    <path d="M99 132 C102 78 129 50 162 50 C197 51 219 79 221 132 C205 113 187 108 162 110 C136 113 116 108 99 132 Z" fill="#3a261f"/>
+    <path d="M102 127 C116 81 193 78 218 128 C200 92 127 91 102 127Z" fill="#6a4a40" opacity=".8"/>
+    <path d="M101 132 C110 217 207 219 220 132" fill="none" stroke="#fff0c5" stroke-width="2" opacity=".16"/>
+    <path d="M101 126 C116 87 136 71 164 70 C192 70 211 88 220 127" fill="none" stroke="#050506" stroke-width="10" opacity=".22"/>
+    <path d="M91 187 C115 240 206 242 233 187" fill="#9e2c26" opacity=".10"/>
+    <path d="M111 155 C127 142 141 138 157 139" fill="none" stroke="#120d0b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M176 139 C194 139 209 144 224 158" fill="none" stroke="#120d0b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M118 166 C132 161 146 162 155 170 M183 170 C197 162 211 162 220 168" fill="none" stroke="#050506" stroke-width="7" stroke-linecap="round"/>
+    <path d="M162 169 C152 196 153 214 168 220" fill="none" stroke="#77543e" stroke-width="4" stroke-linecap="round" opacity=".72"/>
+    <path d="M139 252 C158 235 182 235 202 252" fill="none" stroke="#3b0f0d" stroke-width="5" stroke-linecap="round"/>
+    <path d="M98 124 C128 106 188 106 222 126 L221 145 C190 127 132 128 99 147Z" fill="url(#faceShadow)" opacity=".38"/>
+    <path d="M72 410 C92 330 109 286 129 264" fill="none" stroke="#fff" stroke-width="2" opacity=".08"/>
+  </g>
+</svg>

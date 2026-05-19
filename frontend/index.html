@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Нейро-Шерлок — production noir interrogation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css?v=4">
+</head>
+<body>
+  <div class="film-grain" aria-hidden="true"></div>
+  <main class="shell">
+    <section id="startMenu" class="start-menu screen active">
+      <div class="rain" aria-hidden="true"></div>
+      <div class="hero-poster" aria-hidden="true">
+        <div class="poster-badge">Live interrogation / Gemini</div>
+      </div>
+      <div class="menu-card">
+        <p class="eyebrow">Production casefile · voice + text</p>
+        <h1>Нейро-Шерлок</h1>
+        <p class="tagline">Допрос в нуарной комнате. Подозреваемый врёт только в рамках Case Bible. Вердикт выносит внешний Judge.</p>
+        <label class="menu-label">Выберите дело</label>
+        <select id="caseSelect" class="case-select"></select>
+        <button id="startBtn" class="primary big">Начать расследование</button>
+        <button id="continueBtn" class="ghost">Продолжить последнюю сессию</button>
+      </div>
+      <aside id="settingsPanel" class="settings-panel">
+        <div class="panel-kicker">Audio check</div>
+        <h2>Настройки голоса</h2>
+        <label>Микрофон</label>
+        <select id="micSelect"></select>
+        <button id="testMicBtn" class="icon-button mic-icon">Проверить голос</button>
+        <div class="meter-label"><span>Уровень микрофона</span><b>ожидание</b></div>
+        <div class="meter"><span id="micMeter"></span></div>
+        <label for="volumeRange">Громкость</label>
+        <input id="volumeRange" type="range" min="0" max="100" value="70">
+        <p id="micStatus" class="status">Микрофон ещё не проверен.</p>
+      </aside>
+    </section>
+
+    <section id="gameScene" class="game-scene screen" aria-label="Комната допроса">
+      <button id="backToMenu" class="door-panel"><span>↩</span><strong>Выход</strong><small>в меню дел</small></button>
+
+      <aside id="caseDiary" class="case-diary book-panel">
+        <div class="book-tabs"><span>Дневник дела</span><span id="caseBadge">—</span></div>
+        <h2 id="caseTitle">Дело</h2>
+        <p id="caseSummary"></p>
+        <h3>Хронология</h3><ul id="timelineList"></ul>
+        <h3>Улики</h3><ul id="evidenceList"></ul>
+      </aside>
+
+      <section class="interrogation-room">
+        <div class="window-blinds" aria-hidden="true"></div>
+        <div class="case-photo-strip" aria-hidden="true"><span></span><span></span><span></span></div>
+        <img id="deskLamp" class="desk-lamp" src="/static/assets/sprites/lamp.svg" alt="лампа">
+        <div class="scene-plate"><span>Комната допроса</span><b id="suspectMood">Подозреваемый под лампой</b></div>
+        <div id="suspectSprite" class="suspect neutral" role="img" aria-label="спрайт подозреваемого"></div>
+        <img class="desk" src="/static/assets/sprites/desk.svg" alt="стол">
+        <div class="lamp-light" aria-hidden="true"></div>
+      </section>
+
+      <section class="chat-ledger">
+        <div class="ledger-left"><h2>Протокол допроса</h2><div id="messages" class="messages"></div></div>
+        <div class="ledger-right"><span class="action-caption">Аудио-канал</span><button id="talkBtn" class="talk-button mic-icon">Говорить</button><button id="liveBtn" class="talk-button live" disabled>Живой голос</button><button id="catchBtn" class="lie-button" disabled>Поймал на лжи</button></div>
+      </section>
+
+      <button id="casesButton" class="case-stack"><span class="case-stack-title">Дела</span><small>сменить кейс</small></button>
+
+      <section class="dialog-panel">
+        <div class="detective-icon" aria-hidden="true"></div>
+        <textarea id="msg" placeholder="Спросите о времени, алиби, улике или мотиве..."></textarea>
+        <div class="input-actions"><button id="sendBtn" class="talk-button secondary send-icon" disabled>Отправить</button></div>
+      </section>
+
+      <aside id="notebook" class="notebook" tabindex="0" aria-label="Блокнот заметок">
+        <div class="notebook-cover">Блокнот</div>
+        <div class="notebook-pages">
+          <h3>Заметки следователя</h3>
+          <textarea id="notesArea" placeholder="X vs Y, таймкоды, улики, версии..."></textarea>
+          <button id="saveNotesBtn">Сохранить заметки</button>
+        </div>
+      </aside>
+
+      <div id="contradiction" class="accuse-modal hidden">
+        <div class="modal-card">
+          <button id="closeAccuse" class="modal-close">×</button>
+          <h2>Предъявить противоречие</h2>
+          <p>Формат: X vs Y, потому что Z.</p>
+          <textarea id="explanation" placeholder="Он сказал..., но улика..., значит..."></textarea>
+          <button id="submitBtn" class="primary">Отправить Judge</button>
+        </div>
+      </div>
+
+      <div id="verdict" class="verdict-panel"></div>
+    </section>
+  </main>
+  <audio id="ping"><source src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YQAAAAA=" type="audio/wav"></audio>
+  <script src="/static/app.js?v=4"></script>
+</body>
+</html>
